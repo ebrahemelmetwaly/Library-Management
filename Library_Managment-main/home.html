@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <title>HomePage</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/home.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</head>
+    </head>
+    <body>
+      <nav class="navbar navbar-expand-lg fixed-top p-0" style="background-color: rgba(0, 0, 0, 0.77);" >
+  <div class="container-fluid ">
+    <a class="logo navbar-brand text-white" href="#">Library</a>
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarNavDropdown">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item my-1">
+          <a class="px-3 nav-link text-white active" aria-current="page" href="home.html">Home</a>
+        </li>
+        
+        <li class="nav-item my-1">
+          <a class="px-3  nav-link text-white " href="catalog.html">Catalog</a>
+        </li>
+        <li class="nav-item my-1">
+          <a class="px-3 nav-link text-white" href="favbook.html">Fav Books</a>
+        </li>
+        <li class="nav-item my-1">
+          <a class="px-3 nav-link text-white" href="contactus.html">Contact Us</a>
+        </li>
+        <li class="nav-item my-1">
+          <a class="px-3 nav-link text-white rounded-3" href="#" id="logoutBtn">Logout</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>  
+ 
+
+<div class="hero">
+  <div>
+    <h1 class="display-4 text-white">welcome!</h1>
+    <p>Discover top, new, and recommended reads</p>
+  </div>
+</div>
+ 
+
+<section class="books-section">
+  <h2>Top Books</h2>
+  <div class="book-row" id="top-books">
+    <p class="loading">No top books yet.</p>
+  </div>
+</section>
+
+
+<section class="books-section">
+  <h2>Newly Released</h2>
+  <div class="book-row" id="new-books">
+    <p class="loading">No new releases yet.</p>
+  </div>
+</section>
+ 
+
+<section class="books-section">
+  <h2>Recommended for You</h2>
+  <div class="book-row" id="recommended-books">
+    <p class="loading">No recommendations yet.</p>
+  </div>
+</section>
+
+
+<div class="footer">
+  <i class="fa-brands fa-facebook"></i>
+  <i class="fa-brands fa-instagram"></i>
+  <i class="fa-brands fa-twitter"></i>
+  <i class="fa-brands fa-whatsapp"></i>
+
+</div>
+ 
+<script src="js/home.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>
+
+
